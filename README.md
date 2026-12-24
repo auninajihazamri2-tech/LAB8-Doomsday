@@ -14,9 +14,6 @@
 ---
 
 ## 1. Introduction
----
-
-## 1. Introduction
 
 This report documents a full penetration test of the Doomsday CTF environment for Vulnerability Analysis. The engagement covers the complete attack chain from reconnaissance through to a **full root compromise of the external host `192.168.56.105`**.
 
