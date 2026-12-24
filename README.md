@@ -88,6 +88,7 @@ sudo nmap -sC -sV -p 22,80,110,30109 192.168.56.105
 | 30109/tcp | Custom TCP service | replies `Verison Out Of Date` |
 
 ![All ports](images/02-nmap-allports.png)
+
 *Figure 2. Full port scan.*
 
 ![Service versions](images/03-nmap-services.png)
