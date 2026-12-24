@@ -72,6 +72,7 @@ sudo netdiscover -i eth1 -r 192.168.56.0/24
 Identified `192.168.56.105` (main target) and `192.168.56.107` (internal).
 
 ![Host discovery](images/01-netdiscover.png)
+
 *Figure 1. Host discovery on the host-only network.*
 
 ### 5.2 Port & Service Scan — 192.168.56.105
