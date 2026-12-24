@@ -2,12 +2,18 @@
 
 ## Doomsday CTF Lab: Full Exploitation and Root Compromise
 
-**Student Name:** Nur Auni Najiha Binti Mohd Zamri
-**Student ID:** 52215125840
-**Class:** L01-B04
-**Lab platform:** VulnHub – Doomsday (by c0rruptedb1t)
-**Attacker machine:** Kali Linux (VirtualBox)
+| | |
+|---|---|
+| **Name** | Nur Auni Najiha Binti Mohd Zamri |
+| **Student ID** | 52215125840 |
+| **Class** | L01-B04 |
+| **Course** | IKB21403 Vulnerability Analysis |
+| **Lab platform** | VulnHub – Doomsday (by c0rruptedb1t) |
+| **Attacker machine** | Kali Linux (VirtualBox) |
 
+---
+
+## 1. Introduction
 ---
 
 ## 1. Introduction
